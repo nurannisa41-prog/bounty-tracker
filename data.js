@@ -1,5 +1,5 @@
 window.BOUNTY_DATA = {
- "updated_wib": "3 Dec 2026, 21:47",
+ "updated_wib": "3 Dec 2026, 21:49",
  "bounties": [
   {
    "name": "BREAKWATER GP",
@@ -9,7 +9,7 @@ window.BOUNTY_DATA = {
    "has_rank": true,
    "status": "live",
    "status_label": "Final pending",
-   "rank_html": "Round 3: <b>#874</b> of 6,222 · best #273 · Rev 16 in for the final",
+   "rank_html": "Round 1: <b>#501</b> of 4,221 · Round 2: <b>#273</b> of 5,516 · Round 3: <b>#874</b> of 6,222 · Rev 16 in for the final",
    "meta": "Coastal circuit racer — early trail-braking loads an Apex Exit Surge. Final round Fri 03:00 WIB.",
    "github": "https://github.com/nurannisa41-prog/breakwater-gp",
    "makefun": "https://make.fun/c/best-racing-game-20261202-2000",

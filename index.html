@@ -40,7 +40,7 @@
 </header>
 <main id="grid"></main>
 <footer>Data refreshed automatically from make.fun. Ranks are actual graded results; dev scores are pre-final.</footer>
-<script src="data.js"></script>
+<script>document.write('<script src="data.js?v=' + Math.floor(Date.now() / 300000) + '"><\/script>');</script>
 <script>
   const d = window.BOUNTY_DATA;
   document.getElementById('updated').textContent = d.updated_wib + ' WIB';
