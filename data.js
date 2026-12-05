@@ -1,5 +1,5 @@
 window.BOUNTY_DATA = {
- "updated_wib": "5 Dec 2026, 22:06",
+ "updated_wib": "6 Dec 2026, 00:57",
  "bounties": [
   {
    "name": "FUSEBOX — Round 1",
