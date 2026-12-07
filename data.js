@@ -1,5 +1,5 @@
 window.BOUNTY_DATA = {
- "updated_wib": "7 Dec 2026, 19:15",
+ "updated_wib": "7 Dec 2026, 19:17",
  "bounties": [
   {
    "name": "SILT LANTERN — Round 1",
