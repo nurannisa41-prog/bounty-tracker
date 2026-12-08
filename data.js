@@ -1,5 +1,5 @@
 window.BOUNTY_DATA = {
- "updated_wib": "8 Dec 2026, 18:49",
+ "updated_wib": "8 Dec 2026, 18:51",
  "bounties": [
   {
    "name": "HARBOUR DERBY — Round 1",
