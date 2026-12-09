@@ -1,5 +1,5 @@
 window.BOUNTY_DATA = {
- "updated_wib": "9 Dec 2026, 10:10",
+ "updated_wib": "9 Dec 2026, 11:16",
  "bounties": [
   {
    "name": "BREAKWATER GP — Round 1",
@@ -342,20 +342,22 @@ window.BOUNTY_DATA = {
    "pct": 0.5953055269481634
   },
   {
-   "name": "TINY CHECKERS — Final pending",
+   "name": "TINY CHECKERS — Final",
    "competition": "Tiny checkers engine",
-   "prize": "$100",
-   "graded": false,
+   "prize": "$250",
+   "graded": true,
    "has_rank": true,
    "base": "TINY CHECKERS",
-   "status": "live",
-   "status_label": "Grade pending",
-   "rank_html": "Practice Elo <b>1120</b> · final grade not landed (stated due Dec 29)",
-   "meta": "4KB Python checkers engine vs the ladder.",
+   "status": "final",
+   "status_label": "Final",
+   "rank_html": "Final: <b>#6,769</b> of 20,352 · score 1,120 · best round Final (unpaid)",
+   "meta": "4KB Python checkers engine vs the ladder. Elo 1120 (7W/14D/3L); 48 entries tied at 1120, ordered by spare plies.",
    "github": null,
    "makefun": "https://make.fun/c/tiny-checkers-01-run-20261201",
+   "screenshot": null,
    "stat_big": "1120",
-   "stat_label": "practice Elo · grade pending"
+   "stat_label": "final Elo · #6,769 of 20,352",
+   "pct": 0.33259630503144655
   }
  ]
 };
