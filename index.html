@@ -12,7 +12,10 @@
   h1 { font-size: 26px; margin: 0 0 4px; }
   .sub { color: #8b98a5; font-size: 14px; }
   .sub a { color: #58a6ff; text-decoration: none; }
-  main { max-width: 1100px; margin: 0 auto; padding: 16px 20px 40px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+  main { max-width: 1100px; margin: 0 auto; padding: 16px 20px 40px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+  h2.section { font-size: 19px; margin: 26px 0 12px; }
+  h2.section:first-child { margin-top: 4px; }
   .card { background: #11161d; border: 1px solid #21262d; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
   .card img.shot { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: #000; }
   .statcard { width: 100%; aspect-ratio: 16/9; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; background: linear-gradient(135deg, #14202e, #0d1520); }
@@ -45,9 +48,9 @@
   const d = window.BOUNTY_DATA;
   document.getElementById('updated').textContent = d.updated_wib + ' WIB';
   const grid = document.getElementById('grid');
-  for (const b of d.bounties) {
-    const card = document.createElement('div');
-    card.className = 'card';
+  function card(b) {
+    const el = document.createElement('div');
+    el.className = 'card';
     const media = b.screenshot
       ? `<img class="shot" src="${b.screenshot}" alt="${b.name} screenshot">`
       : `<div class="statcard"><div class="big">${b.stat_big || ''}</div><div class="lbl">${b.stat_label || ''}</div></div>`;
@@ -55,7 +58,7 @@
       b.github ? `<a href="${b.github}">GitHub repo</a>` : '',
       b.makefun ? `<a href="${b.makefun}">make.fun competition</a>` : ''
     ].filter(Boolean).join('');
-    card.innerHTML = `${media}<div class="body">
+    el.innerHTML = `${media}<div class="body">
       <div><span class="badge ${b.status}">${b.status_label}</span></div>
       <div class="title">${b.name}</div>
       <div class="comp">${b.competition} · ${b.prize}</div>
@@ -63,8 +66,24 @@
       <div class="meta">${b.meta}</div>
       <div class="links">${links}</div>
     </div>`;
-    grid.appendChild(card);
+    return el;
   }
+  const live = d.bounties.filter(b => b.status !== 'final');
+  const finals = d.bounties.filter(b => b.status === 'final')
+    .sort((a, b) => (a.pct ?? 1) - (b.pct ?? 1));
+  function section(title, items) {
+    if (!items.length) return;
+    const h = document.createElement('h2');
+    h.className = 'section';
+    h.textContent = title;
+    grid.appendChild(h);
+    const g = document.createElement('div');
+    g.className = 'grid';
+    for (const b of items) g.appendChild(card(b));
+    grid.appendChild(g);
+  }
+  section('Live', live);
+  section('Finals', finals);
 </script>
 </body>
 </html>
