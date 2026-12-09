@@ -1,5 +1,5 @@
 window.BOUNTY_DATA = {
- "updated_wib": "9 Dec 2026, 08:44",
+ "updated_wib": "9 Dec 2026, 08:48",
  "bounties": [
   {
    "name": "BREAKWATER GP — Round 1",
@@ -353,7 +353,7 @@ window.BOUNTY_DATA = {
    "rank_html": "Practice Elo <b>1120</b> · final grade not landed (stated due Dec 29)",
    "meta": "4KB Python checkers engine vs the ladder.",
    "github": null,
-   "makefun": "https://make.fun/c/tiny-checkers-01-run-20261203",
+   "makefun": "https://make.fun/c/tiny-checkers-01-run-20261201",
    "stat_big": "1120",
    "stat_label": "practice Elo · grade pending"
   }
