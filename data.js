@@ -1,5 +1,5 @@
 window.BOUNTY_DATA = {
- "updated_wib": "10 Dec 2026, 22:03",
+ "updated_wib": "11 Dec 2026, 01:35",
  "bounties": [
   {
    "name": "BREAKWATER GP — Round 1",
